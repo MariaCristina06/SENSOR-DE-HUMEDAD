@@ -1,7 +1,6 @@
 # SENSOR-DE-HUMEDAD
 Codigo fuente del algoritmo de prediccion de humedad 
-# SENSOR-DE-HUMEDAD
-Codigo fuente del algoritmo de prediccion de humedad 
+
 
 
 from google.colab import files
